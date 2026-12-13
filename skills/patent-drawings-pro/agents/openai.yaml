@@ -1,0 +1,4 @@
+interface:
+  display_name: "专利附图绘制与修订（融合版）"
+  short_description: "按实物与交底绘制三类专利附图，核对结构、图际对应与历次修图要求"
+  default_prompt: "使用 $patent-drawings-pro，按本次材料绘制或修改专利附图，逐项核对修改要求及全部关联视图，交付指定格式。"
